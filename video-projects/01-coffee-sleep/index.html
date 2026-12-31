@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 100%; height: 100%; }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="90"
+      data-width="1920"
+      data-height="1080"
+    >
+      <!-- 12 镜时间轴：按 storyboard 分镜顺序，依据 12 段 TTS 实测时长重排（每镜配音 + 约 1s 留白，总长 90.0s） -->
+      <div id="s01" data-composition-id="s01" data-composition-src="compositions/s01-desk.html" data-start="0" data-duration="6.3" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s02" data-composition-id="s02" data-composition-src="compositions/s02-night.html" data-start="6.3" data-duration="6.9" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s03" data-composition-id="s03" data-composition-src="compositions/s03-adenosine.html" data-start="13.2" data-duration="6.9" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s04" data-composition-id="s04" data-composition-src="compositions/s04-accumulate.html" data-start="20.1" data-duration="7.3" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s05" data-composition-id="s05" data-composition-src="compositions/s05-caffeine.html" data-start="27.4" data-duration="7.3" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s06" data-composition-id="s06" data-composition-src="compositions/s06-block.html" data-start="34.7" data-duration="11.7" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s07" data-composition-id="s07" data-composition-src="compositions/s07-metabolism.html" data-start="46.4" data-duration="7.7" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s08" data-composition-id="s08" data-composition-src="compositions/s08-timeline.html" data-start="54.1" data-duration="7.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s09" data-composition-id="s09" data-composition-src="compositions/s09-tips.html" data-start="61.9" data-duration="11" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s10" data-composition-id="s10" data-composition-src="compositions/s10-desk-calm.html" data-start="72.9" data-duration="4.5" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s11" data-composition-id="s11" data-composition-src="compositions/s11-summary.html" data-start="77.4" data-duration="8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s12" data-composition-id="s12" data-composition-src="compositions/s12-end.html" data-start="85.4" data-duration="4.6" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+
+      <!-- 逐镜配音（qwen-audio-3.1-tts-plus / longanlingxin_v3.1 / speed 0.95），起始时间与对应镜头一致 -->
+      <audio id="a01" class="clip" src="assets/audio/s01.wav" data-start="0" data-duration="5.305" data-track-index="2" data-volume="1"></audio>
+      <audio id="a02" class="clip" src="assets/audio/s02.wav" data-start="6.3" data-duration="5.979" data-track-index="2" data-volume="1"></audio>
+      <audio id="a03" class="clip" src="assets/audio/s03.wav" data-start="13.2" data-duration="5.979" data-track-index="2" data-volume="1"></audio>
+      <audio id="a04" class="clip" src="assets/audio/s04.wav" data-start="20.1" data-duration="6.316" data-track-index="2" data-volume="1"></audio>
+      <audio id="a05" class="clip" src="assets/audio/s05.wav" data-start="27.4" data-duration="6.316" data-track-index="2" data-volume="1"></audio>
+      <audio id="a06" class="clip" src="assets/audio/s06.wav" data-start="34.7" data-duration="10.695" data-track-index="2" data-volume="1"></audio>
+      <audio id="a07" class="clip" src="assets/audio/s07.wav" data-start="46.4" data-duration="6.653" data-track-index="2" data-volume="1"></audio>
+      <audio id="a08" class="clip" src="assets/audio/s08.wav" data-start="54.1" data-duration="6.821" data-track-index="2" data-volume="1"></audio>
+      <audio id="a09" class="clip" src="assets/audio/s09.wav" data-start="61.9" data-duration="9.937" data-track-index="2" data-volume="1"></audio>
+      <audio id="a10" class="clip" src="assets/audio/s10.wav" data-start="72.9" data-duration="3.537" data-track-index="2" data-volume="1"></audio>
+      <audio id="a11" class="clip" src="assets/audio/s11.wav" data-start="77.4" data-duration="6.989" data-track-index="2" data-volume="1"></audio>
+      <audio id="a12" class="clip" src="assets/audio/s12.wav" data-start="85.4" data-duration="3.368" data-track-index="2" data-volume="1"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,97 @@
+<template>
+  <style>
+    @font-face { font-family: "MSYH"; src: local("Microsoft YaHei"), local("Microsoft YaHei Regular"), local("微软雅黑"); font-weight: 400; }
+    @font-face { font-family: "MSYH"; src: local("Microsoft YaHei Bold"), local("Microsoft YaHei"); font-weight: 700; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "MSYH"; background: #1E2A44; }
+    .s02-illus { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+    .s02-head { position: absolute; left: 200px; top: 100px; }
+    .s02-kicker { font-size: 36px; font-weight: 400; color: #8FA6C9; letter-spacing: 8px; margin-bottom: 14px; }
+    .s02-h1 { font-size: 86px; font-weight: 700; color: #F5F0E4; line-height: 1.15; letter-spacing: 2px; }
+    .s02-h2 { font-size: 56px; font-weight: 700; color: #FFD08A; margin-top: 16px; letter-spacing: 2px; }
+    .s02-sub { position: absolute; left: 0; right: 0; bottom: 104px; display: flex; justify-content: center; }
+    .s02-sub span { background: rgba(36, 52, 71, 0.88); color: #F7FAFF; font-size: 38px; font-weight: 400; line-height: 1.4; padding: 18px 42px; border-radius: 18px; letter-spacing: 1px; max-width: 1580px; text-align: center; }
+  </style>
+
+  <div id="root" data-composition-id="s02" data-width="1920" data-height="1080">
+    <svg class="s02-illus" id="s02-illus" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="0" y="0" width="1920" height="1080" fill="#1E2A44" />
+      <!-- 墙上小星 -->
+      <g fill="#8FA6C9">
+        <circle cx="220" cy="150" r="3" />
+        <circle cx="430" cy="86" r="2.5" />
+        <circle cx="700" cy="140" r="3" />
+        <circle cx="980" cy="84" r="2.5" />
+        <circle cx="1180" cy="176" r="3" />
+        <circle cx="1540" cy="80" r="2.5" />
+        <circle cx="1760" cy="230" r="3" />
+      </g>
+
+      <!-- 夜窗（蓝灰月亮） -->
+      <g>
+        <rect x="1340" y="140" width="400" height="340" rx="16" fill="#16203A" stroke="#3E5378" stroke-width="14" />
+        <line x1="1540" y1="144" x2="1540" y2="476" stroke="#3E5378" stroke-width="12" />
+        <line x1="1344" y1="310" x2="1736" y2="310" stroke="#3E5378" stroke-width="12" />
+        <circle cx="1480" cy="240" r="52" fill="#AFC4E2" />
+        <circle cx="1500" cy="224" r="44" fill="#16203A" />
+        <circle cx="1620" cy="220" r="3" fill="#C9D8EE" />
+        <circle cx="1668" cy="268" r="2.5" fill="#C9D8EE" />
+        <circle cx="1430" cy="400" r="2.5" fill="#C9D8EE" />
+      </g>
+
+      <!-- 床 -->
+      <g>
+        <rect x="320" y="470" width="72" height="250" rx="18" fill="#34496F" />
+        <rect x="360" y="640" width="1200" height="130" rx="26" fill="#2C3F61" />
+        <rect x="430" y="590" width="240" height="96" rx="26" fill="#C9D8EE" />
+
+        <g id="s02-sleeper">
+          <circle cx="540" cy="606" r="60" fill="#F6D2A8" />
+          <path d="M480,588 C482,520 600,512 602,588 C590,558 560,548 540,548 C515,548 490,560 480,588 Z" fill="#2A2233" />
+          <ellipse cx="524" cy="600" rx="12" ry="14" fill="#FFFFFF" />
+          <ellipse cx="556" cy="600" rx="12" ry="14" fill="#FFFFFF" />
+          <circle cx="526" cy="596" r="5" fill="#1E2A44" />
+          <circle cx="554" cy="596" r="5" fill="#1E2A44" />
+          <path d="M528,634 q12,6 24,0" fill="none" stroke="#8A5A3A" stroke-width="5" stroke-linecap="round" />
+        </g>
+
+        <rect x="660" y="596" width="880" height="160" rx="30" fill="#3E5E86" />
+        <rect x="660" y="640" width="880" height="16" fill="#4E749E" />
+
+        <!-- 手机微光 -->
+        <circle id="s02-glow" cx="628" cy="540" r="70" fill="#7FA8DA" opacity="0.28" />
+        <rect x="602" y="500" width="52" height="88" rx="10" fill="#16203A" stroke="#7FA8DA" stroke-width="5" />
+        <rect x="612" y="514" width="32" height="46" rx="4" fill="#4E749E" />
+        <circle cx="620" cy="592" r="14" fill="#F6D2A8" />
+      </g>
+
+      <!-- 床头柜与台灯 -->
+      <g>
+        <rect x="1580" y="700" width="220" height="200" rx="14" fill="#2C3F61" />
+        <rect x="1660" y="650" width="60" height="54" rx="8" fill="#34496F" />
+        <polygon points="1640,650 1740,650 1722,588 1658,588" fill="#F0C37A" />
+        <circle cx="1690" cy="610" r="96" fill="#FFDF8A" opacity="0.16" />
+      </g>
+    </svg>
+
+    <div class="s02-head">
+      <div class="s02-kicker">生活知识科普 · 开场</div>
+      <h1 class="s02-h1">晚上却翻来覆去睡不着</h1>
+      <div class="s02-h2">咖啡为什么让人失眠？</div>
+    </div>
+
+    <div class="s02-sub"><span>可晚上躺上床，脑子还很清醒，翻来覆去睡不着，这是为什么？</span></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s02-illus", { y: 16 }, { y: 0, duration: 0.8, ease: "power2.out" }, 0);
+    tl.fromTo(".s02-kicker", { y: 10 }, { y: 0, duration: 0.6, ease: "power2.out" }, 0);
+    tl.fromTo(".s02-h1", { y: 30 }, { y: 0, duration: 0.8, ease: "power3.out" }, 0.1);
+    tl.fromTo(".s02-h2", { y: 22 }, { y: 0, duration: 0.7, ease: "power3.out" }, 0.35);
+    tl.fromTo(".s02-sub", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.6, ease: "power2.out" }, 0.35);
+    tl.fromTo("#s02-sleeper", { rotation: 0 }, { rotation: -4, duration: 0.8, yoyo: true, repeat: 3, ease: "sine.inOut", transformOrigin: "50% 100%" }, 1.4);
+    tl.fromTo("#s02-glow", { opacity: 0.28 }, { opacity: 0.5, duration: 0.9, yoyo: true, repeat: 3, ease: "sine.inOut" }, 1.0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s02"] = tl;
+  </script>
+</template>

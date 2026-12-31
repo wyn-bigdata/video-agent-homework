@@ -1,0 +1,86 @@
+<template>
+  <style>
+    @font-face { font-family: "MSYH"; src: local("Microsoft YaHei"), local("Microsoft YaHei Regular"), local("微软雅黑"); font-weight: 400; }
+    @font-face { font-family: "MSYH"; src: local("Microsoft YaHei Bold"), local("Microsoft YaHei"); font-weight: 700; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "MSYH"; background: #EEF4FB; }
+    .s03-illus { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+    .s03-head { position: absolute; left: 200px; top: 100px; }
+    .s03-kicker { font-size: 36px; font-weight: 400; color: #6E86A3; letter-spacing: 8px; margin-bottom: 14px; }
+    .s03-h1 { font-size: 82px; font-weight: 700; color: #243447; line-height: 1.15; letter-spacing: 2px; }
+    .s03-h2 { font-size: 92px; font-weight: 700; color: #2F5F9E; margin-top: 12px; letter-spacing: 2px; }
+    .s03-sub { position: absolute; left: 0; right: 0; bottom: 104px; display: flex; justify-content: center; }
+    .s03-sub span { background: rgba(36, 52, 71, 0.88); color: #F7FAFF; font-size: 38px; font-weight: 400; line-height: 1.4; padding: 18px 42px; border-radius: 18px; letter-spacing: 1px; max-width: 1580px; text-align: center; }
+  </style>
+
+  <div id="root" data-composition-id="s03" data-width="1920" data-height="1080">
+    <svg class="s03-illus" id="s03-illus" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="0" y="0" width="1920" height="1080" fill="#EEF4FB" />
+      <rect x="0" y="0" width="1920" height="14" fill="#D6E4F5" />
+
+      <!-- 大脑 -->
+      <g>
+        <ellipse cx="1060" cy="600" rx="310" ry="215" fill="#BFD7F0" />
+        <ellipse cx="1060" cy="584" rx="305" ry="212" fill="#DCE9F8" />
+        <ellipse cx="920" cy="420" rx="108" ry="70" fill="#DCE9F8" />
+        <ellipse cx="1060" cy="388" rx="120" ry="70" fill="#DCE9F8" />
+        <ellipse cx="1200" cy="424" rx="100" ry="66" fill="#DCE9F8" />
+        <g fill="none" stroke="#B9D2EE" stroke-width="8" stroke-linecap="round">
+          <path d="M880,560 q44,-42 88,-8 q44,32 88,-4" />
+          <path d="M1000,690 q48,-40 96,-6 q46,32 92,-8" />
+          <path d="M860,660 q30,28 72,18" />
+          <path d="M1170,510 q40,-30 78,2" />
+        </g>
+        <!-- 蓝色腺苷小圆点逐个出现 -->
+        <g fill="#3F7FD6">
+          <circle class="s03-dot" cx="880" cy="540" r="17" />
+          <circle class="s03-dot" cx="950" cy="492" r="15" />
+          <circle class="s03-dot" cx="1010" cy="600" r="18" />
+          <circle class="s03-dot" cx="1072" cy="522" r="16" />
+          <circle class="s03-dot" cx="1132" cy="612" r="19" />
+          <circle class="s03-dot" cx="1192" cy="502" r="15" />
+          <circle class="s03-dot" cx="1252" cy="582" r="18" />
+          <circle class="s03-dot" cx="932" cy="652" r="16" />
+          <circle class="s03-dot" cx="1012" cy="704" r="18" />
+          <circle class="s03-dot" cx="1092" cy="642" r="15" />
+          <circle class="s03-dot" cx="1164" cy="692" r="17" />
+          <circle class="s03-dot" cx="1232" cy="652" r="16" />
+        </g>
+      </g>
+
+      <!-- 图例：腺苷 -->
+      <g>
+        <circle cx="920" cy="820" r="15" fill="#3F7FD6" />
+        <text x="948" y="832" font-family="MSYH" font-size="34" fill="#2F5F9E" font-weight="700">腺苷</text>
+      </g>
+
+      <!-- 蓝灰睡眠图标（蓝/灰体系） -->
+      <g id="s03-sleep">
+        <circle cx="1570" cy="470" r="96" fill="#DCE9F8" />
+        <circle cx="1552" cy="462" r="42" fill="#3F7FD6" />
+        <circle cx="1572" cy="444" r="34" fill="#DCE9F8" />
+        <text x="1592" y="524" font-family="MSYH" font-size="38" fill="#2F5F9E" font-weight="700">Zzz</text>
+      </g>
+    </svg>
+
+    <div class="s03-head">
+      <div class="s03-kicker">困意从哪来</div>
+      <h1 class="s03-h1">腺苷 = 身体产生的</h1>
+      <div class="s03-h2">“困意信号”</div>
+    </div>
+
+    <div class="s03-sub"><span>大脑里有一种叫腺苷的物质，可以理解成身体自己产生的困意信号。</span></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s03-illus", { y: 16 }, { y: 0, duration: 0.8, ease: "power2.out" }, 0);
+    tl.fromTo(".s03-kicker", { y: 10 }, { y: 0, duration: 0.6, ease: "power2.out" }, 0);
+    tl.fromTo(".s03-h1", { y: 30 }, { y: 0, duration: 0.8, ease: "power3.out" }, 0.1);
+    tl.fromTo(".s03-h2", { y: 24 }, { y: 0, duration: 0.7, ease: "power3.out" }, 0.3);
+    tl.fromTo(".s03-sub", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 0.3);
+    tl.fromTo(".s03-dot", { opacity: 0, scale: 0 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)", stagger: 0.35 }, 0.6);
+    tl.fromTo("#s03-sleep", { opacity: 0, scale: 0.7, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2)" }, 5.0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s03"] = tl;
+  </script>
+</template>

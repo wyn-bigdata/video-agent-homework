@@ -1,0 +1,92 @@
+<template>
+  <style>
+    @font-face { font-family: "MSYH"; src: local("Microsoft YaHei"), local("Microsoft YaHei Regular"), local("微软雅黑"); font-weight: 400; }
+    @font-face { font-family: "MSYH"; src: local("Microsoft YaHei Bold"), local("Microsoft YaHei"); font-weight: 700; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "MSYH"; background: #F2F7FC; }
+    .s08-illus { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+    .s08-head { position: absolute; left: 200px; top: 96px; }
+    .s08-kicker { font-size: 36px; font-weight: 400; color: #6E86A3; letter-spacing: 8px; margin-bottom: 14px; }
+    .s08-h1 { font-size: 80px; font-weight: 700; color: #B85C22; line-height: 1.15; letter-spacing: 2px; }
+    .s08-h2 { font-size: 54px; font-weight: 700; color: #243447; margin-top: 14px; letter-spacing: 2px; }
+    .s08-sub { position: absolute; left: 0; right: 0; bottom: 104px; display: flex; justify-content: center; }
+    .s08-sub span { background: rgba(36, 52, 71, 0.88); color: #F7FAFF; font-size: 38px; font-weight: 400; line-height: 1.4; padding: 18px 42px; border-radius: 18px; letter-spacing: 1px; max-width: 1580px; text-align: center; }
+  </style>
+
+  <div id="root" data-composition-id="s08" data-width="1920" data-height="1080">
+    <svg class="s08-illus" id="s08-illus" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="0" y="0" width="1920" height="1080" fill="#F2F7FC" />
+      <rect x="0" y="0" width="1920" height="14" fill="#D6E4F5" />
+
+      <text x="400" y="360" font-family="MSYH" font-size="36" fill="#6B4423" font-weight="700">咖啡因残留</text>
+
+      <line x1="380" y1="700" x2="1620" y2="700" stroke="#C7D3E3" stroke-width="10" stroke-linecap="round" />
+
+      <!-- 四根残留量柱（从上午到傍晚递减但未清零） -->
+      <g fill="#8A5A32">
+        <rect class="s08-bar" x="420" y="400" width="120" height="300" rx="14" />
+        <rect class="s08-bar" x="770" y="485" width="120" height="215" rx="14" />
+        <rect class="s08-bar" x="1120" y="575" width="120" height="125" rx="14" />
+        <rect class="s08-bar" x="1470" y="630" width="120" height="70" rx="14" />
+      </g>
+
+      <!-- 傍晚仍有残留的小分子 -->
+      <g id="s08-rest" fill="#8A5A32">
+        <circle cx="1540" cy="600" r="12" />
+        <circle cx="1520" cy="566" r="10" />
+        <circle cx="1570" cy="560" r="10" />
+      </g>
+
+      <!-- 时间轴末端接夜晚卧室（蓝灰体系） -->
+      <g id="s08-bedroom">
+        <line x1="1608" y1="664" x2="1650" y2="664" stroke="#6E86A3" stroke-width="8" stroke-linecap="round" />
+        <polygon points="1656,664 1636,650 1636,678" fill="#6E86A3" />
+        <rect x="1668" y="580" width="18" height="116" rx="8" fill="#2F5F9E" />
+        <rect x="1668" y="668" width="18" height="28" rx="6" fill="#2F5F9E" />
+        <rect x="1852" y="668" width="18" height="28" rx="6" fill="#2F5F9E" />
+        <rect x="1686" y="616" width="184" height="54" rx="12" fill="#7FA8DA" />
+        <rect x="1694" y="598" width="52" height="26" rx="10" fill="#FFFFFF" stroke="#A9BED8" stroke-width="4" />
+        <circle cx="1718" cy="596" r="17" fill="#8FA6C2" />
+        <rect x="1748" y="606" width="122" height="64" rx="12" fill="#4A7FC1" />
+        <text x="1782" y="742" text-anchor="middle" font-family="MSYH" font-size="30" fill="#6E86A3" font-weight="700">夜晚卧室</text>
+      </g>
+
+      <!-- 蓝灰月亮提示夜晚 -->
+      <g id="s08-moon">
+        <circle cx="1796" cy="452" r="38" fill="#3F7FD6" />
+        <circle cx="1814" cy="436" r="30" fill="#F2F7FC" />
+        <text x="1742" y="418" font-family="MSYH" font-size="32" fill="#2F5F9E" font-weight="700">Zzz</text>
+      </g>
+
+      <g font-family="MSYH" font-size="40" font-weight="700" fill="#243447" text-anchor="middle">
+        <text x="480" y="770">上午 9:00</text>
+        <text x="830" y="770">中午</text>
+        <text x="1180" y="770">下午</text>
+        <text x="1530" y="770">傍晚 18:00</text>
+      </g>
+    </svg>
+
+    <div class="s08-head">
+      <div class="s08-kicker">为什么早上喝晚上还睡不着</div>
+      <h1 class="s08-h1">傍晚仍有残留</h1>
+      <div class="s08-h2">晚上困意被挡住，难以入睡</div>
+    </div>
+
+    <div class="s08-sub"><span>所以上午喝的咖啡，傍晚可能还有残留，晚上困意被挡住，就容易失眠。</span></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s08-illus", { y: 16 }, { y: 0, duration: 0.7, ease: "power2.out" }, 0);
+    tl.fromTo(".s08-kicker", { y: 10 }, { y: 0, duration: 0.6, ease: "power2.out" }, 0);
+    tl.fromTo(".s08-h1", { y: 30 }, { y: 0, duration: 0.8, ease: "power3.out" }, 0.1);
+    tl.fromTo(".s08-sub", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 0.3);
+    tl.fromTo(".s08-bar", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.6, ease: "power2.out", stagger: 0.35 }, 0.5);
+    tl.fromTo("#s08-rest", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, 2.2);
+    tl.fromTo("#s08-bedroom", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.6, ease: "power2.out" }, 4.4);
+    tl.fromTo("#s08-moon", { opacity: 0, scale: 0.7, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2)" }, 3.2);
+    tl.to("#s08-rest", { opacity: 0.45, duration: 0.5, yoyo: true, repeat: 1, ease: "sine.inOut" }, 4.4);
+    tl.to("#s08-moon", { scale: 1.1, duration: 0.5, yoyo: true, repeat: 1, ease: "sine.inOut", transformOrigin: "50% 50%" }, 5.4);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s08"] = tl;
+  </script>
+</template>

@@ -1,0 +1,63 @@
+<template>
+  <style>
+    @font-face { font-family: "MSYH"; src: local("Microsoft YaHei"), local("Microsoft YaHei Regular"), local("微软雅黑"); font-weight: 400; }
+    @font-face { font-family: "MSYH"; src: local("Microsoft YaHei Bold"), local("Microsoft YaHei"); font-weight: 700; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "MSYH"; background: #F8EAD0; }
+    .s12-bg { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+    .s12-center { position: absolute; left: 0; right: 0; top: 330px; text-align: center; }
+    .s12-kicker { font-size: 40px; font-weight: 400; color: #A06A34; letter-spacing: 10px; margin-bottom: 24px; }
+    .s12-h1 { font-size: 96px; font-weight: 700; color: #3A2B22; letter-spacing: 3px; line-height: 1.18; }
+    .s12-line { width: 180px; height: 8px; border-radius: 4px; background: #B85C22; margin: 38px auto 0; }
+    .s12-sub { position: absolute; left: 0; right: 0; bottom: 104px; display: flex; justify-content: center; }
+    .s12-sub span { background: rgba(58, 43, 34, 0.86); color: #FFF9EE; font-size: 38px; font-weight: 400; line-height: 1.4; padding: 18px 42px; border-radius: 18px; letter-spacing: 1px; max-width: 1580px; text-align: center; }
+  </style>
+
+  <div id="root" data-composition-id="s12" data-width="1920" data-height="1080">
+    <svg class="s12-bg" id="s12-bg" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="0" y="0" width="1920" height="1080" fill="#F8EAD0" />
+      <circle cx="300" cy="220" r="180" fill="#FBF3E3" />
+      <circle cx="1660" cy="840" r="220" fill="#F2DDB4" />
+      <circle cx="1680" cy="210" r="110" fill="#FBF3E3" />
+      <circle cx="240" cy="880" r="130" fill="#F2DDB4" />
+
+      <!-- 左下角蓝灰月亮（统一蓝/灰体系） -->
+      <g id="s12-moon">
+        <circle cx="220" cy="620" r="46" fill="#3F7FD6" />
+        <circle cx="242" cy="600" r="37" fill="#F2DDB4" />
+        <text x="268" y="600" font-family="MSYH" font-size="34" fill="#2F5F9E" font-weight="700">Zzz</text>
+      </g>
+
+      <!-- 右下角咖啡杯 -->
+      <g id="s12-cup">
+        <ellipse cx="1690" cy="700" rx="96" ry="18" fill="#E6C894" />
+        <path d="M1620,560 L1760,560 L1746,680 Q1690,706 1634,680 Z" fill="#FFFDF7" stroke="#C9773A" stroke-width="9" />
+        <path d="M1760,590 q54,8 46,48 q-8,30 -50,28" fill="none" stroke="#C9773A" stroke-width="10" stroke-linecap="round" />
+        <ellipse cx="1690" cy="564" rx="66" ry="13" fill="#8A5A32" />
+        <g fill="none" stroke="#D9C3A5" stroke-width="8" stroke-linecap="round">
+          <path d="M1664,520 q-14,-28 0,-56" />
+          <path d="M1712,514 q-14,-28 0,-56" />
+        </g>
+      </g>
+    </svg>
+
+    <div class="s12-center">
+      <div class="s12-kicker">生活知识科普 · 完</div>
+      <h1 class="s12-h1">为什么咖啡喝完会睡不着？</h1>
+      <div class="s12-line"></div>
+    </div>
+
+    <div class="s12-sub"><span>关于咖啡和睡眠的小知识，就到这里。</span></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(".s12-kicker", { y: 10 }, { y: 0, duration: 0.5, ease: "power2.out" }, 0.05);
+    tl.fromTo(".s12-h1", { y: 28 }, { y: 0, duration: 0.7, ease: "power3.out" }, 0.15);
+    tl.fromTo(".s12-line", { opacity: 0, scaleX: 0, transformOrigin: "50% 50%" }, { opacity: 1, scaleX: 1, duration: 0.5, ease: "power2.out" }, 0.45);
+    tl.fromTo(".s12-sub", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 0.3);
+    tl.fromTo("#s12-moon", { opacity: 0, scale: 0.7, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2)" }, 0.4);
+    tl.fromTo("#s12-cup", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.6, ease: "power2.out" }, 0.4);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s12"] = tl;
+  </script>
+</template>

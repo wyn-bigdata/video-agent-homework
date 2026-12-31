@@ -1,0 +1,108 @@
+<template>
+  <style>
+    @font-face { font-family: "MSYH"; src: local("Microsoft YaHei"), local("Microsoft YaHei Regular"), local("微软雅黑"); font-weight: 400; }
+    @font-face { font-family: "MSYH"; src: local("Microsoft YaHei Bold"), local("Microsoft YaHei"); font-weight: 700; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "MSYH"; background: #F8EAD0; }
+    .s01-illus { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+    .s01-head { position: absolute; left: 200px; top: 108px; }
+    .s01-kicker { font-size: 36px; font-weight: 400; color: #8A5A2B; letter-spacing: 8px; margin-bottom: 14px; }
+    .s01-h1 { font-size: 92px; font-weight: 700; color: #3A2B22; line-height: 1.15; letter-spacing: 2px; }
+    .s01-h1 .hl { color: #B85C22; }
+    .s01-sub { position: absolute; left: 0; right: 0; bottom: 112px; display: flex; justify-content: center; }
+    .s01-sub span { background: rgba(58, 43, 34, 0.86); color: #FFF8EC; font-size: 40px; font-weight: 400; line-height: 1.2; padding: 22px 46px; border-radius: 18px; letter-spacing: 1px; white-space: nowrap; }
+  </style>
+
+  <div id="root" data-composition-id="s01" data-width="1920" data-height="1080">
+    <svg class="s01-illus" id="s01-illus" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" data-layout-allow-overflow>
+      <!-- 墙 -->
+      <rect x="0" y="0" width="1920" height="1080" fill="#F8EAD0" />
+      <!-- 晨光 -->
+      <circle cx="300" cy="530" r="320" fill="#FFE7B0" opacity="0.5" />
+      <circle cx="300" cy="530" r="200" fill="#FFDE97" opacity="0.6" />
+      <!-- 窗户 -->
+      <g>
+        <rect x="100" y="410" width="400" height="280" rx="18" fill="#FFF7E2" stroke="#C98A4B" stroke-width="14" />
+        <line x1="300" y1="414" x2="300" y2="686" stroke="#C98A4B" stroke-width="12" />
+        <line x1="104" y1="550" x2="496" y2="550" stroke="#C98A4B" stroke-width="12" />
+        <circle cx="214" cy="500" r="42" fill="#FFC85E" />
+      </g>
+      <!-- 光束 -->
+      <polygon points="500,420 980,690 720,690 500,560" fill="#FFE8B2" opacity="0.45" />
+
+      <!-- 人物（先画，桌面盖住下半身） -->
+      <g>
+        <rect x="1600" y="548" width="220" height="220" rx="84" fill="#6F9E85" />
+        <rect x="1684" y="486" width="52" height="70" rx="20" fill="#F6D2A8" />
+        <circle cx="1710" cy="404" r="92" fill="#F6D2A8" />
+        <path d="M1622,392 C1626,300 1804,286 1806,392 C1806,350 1760,330 1710,330 C1660,330 1622,350 1622,392 Z" fill="#4A3529" />
+        <path d="M1676,410 q16,-14 32,0" fill="none" stroke="#4A3529" stroke-width="7" stroke-linecap="round" />
+        <path d="M1732,410 q16,-14 32,0" fill="none" stroke="#4A3529" stroke-width="7" stroke-linecap="round" />
+        <path d="M1688,446 q26,22 52,0" fill="none" stroke="#8A5A3A" stroke-width="7" stroke-linecap="round" />
+        <g id="s01-armgroup">
+          <path d="M1616,650 Q1640,556 1690,512" fill="none" stroke="#6F9E85" stroke-width="50" stroke-linecap="round" />
+          <circle cx="1702" cy="500" r="26" fill="#F6D2A8" />
+          <rect x="1682" y="438" width="64" height="58" rx="12" fill="#FFF6E6" stroke="#C9773A" stroke-width="7" />
+          <ellipse cx="1714" cy="440" rx="26" ry="7" fill="#7A4A2A" />
+        </g>
+      </g>
+
+      <!-- 书桌 -->
+      <rect x="0" y="686" width="1920" height="16" fill="#E6B77E" />
+      <rect x="0" y="700" width="1920" height="46" fill="#D9A15E" />
+      <rect x="0" y="746" width="1920" height="334" fill="#B77C3C" />
+
+      <!-- 课本 -->
+      <g>
+        <rect x="560" y="624" width="330" height="66" rx="12" fill="#6F9E85" />
+        <rect x="560" y="630" width="330" height="10" rx="5" fill="#A9CDBB" opacity="0.7" />
+        <rect x="566" y="624" width="14" height="66" rx="6" fill="#4E7D66" opacity="0.8" />
+        <rect x="626" y="650" width="120" height="16" rx="6" fill="#FFFFFF" opacity="0.55" />
+        <rect x="592" y="566" width="286" height="58" rx="12" fill="#C97B55" />
+        <rect x="592" y="572" width="286" height="9" rx="4" fill="#E5AE93" opacity="0.8" />
+        <rect x="598" y="566" width="12" height="58" rx="6" fill="#A85E3E" opacity="0.8" />
+        <rect x="650" y="588" width="104" height="14" rx="6" fill="#FFFFFF" opacity="0.55" />
+      </g>
+
+      <!-- 摊开的笔记本 -->
+      <g>
+        <rect x="980" y="590" width="320" height="100" rx="10" fill="#FFFDF7" stroke="#E3CBA3" stroke-width="5" />
+        <line x1="1140" y1="596" x2="1140" y2="684" stroke="#E3CBA3" stroke-width="4" />
+        <line x1="1010" y1="622" x2="1114" y2="622" stroke="#EADFC8" stroke-width="6" stroke-linecap="round" />
+        <line x1="1010" y1="648" x2="1114" y2="648" stroke="#EADFC8" stroke-width="6" stroke-linecap="round" />
+        <line x1="1166" y1="622" x2="1270" y2="622" stroke="#EADFC8" stroke-width="6" stroke-linecap="round" />
+        <line x1="1166" y1="648" x2="1270" y2="648" stroke="#EADFC8" stroke-width="6" stroke-linecap="round" />
+      </g>
+
+      <!-- 冒热气的咖啡杯 -->
+      <g>
+        <g class="s01-steam" fill="none" stroke="#C9A87C" stroke-width="9" stroke-linecap="round">
+          <path d="M1430,520 q-16,-24 0,-48 q16,-24 0,-48" />
+          <path d="M1465,516 q-16,-26 0,-52 q16,-26 0,-52" />
+          <path d="M1500,520 q-16,-24 0,-48 q16,-24 0,-48" />
+        </g>
+        <path d="M1540,588 q56,0 56,50 q0,50 -56,50" fill="none" stroke="#C9773A" stroke-width="14" stroke-linecap="round" />
+        <rect x="1390" y="544" width="150" height="150" rx="24" fill="#FFF6E6" stroke="#C9773A" stroke-width="9" />
+        <ellipse cx="1465" cy="546" rx="66" ry="17" fill="#7A4A2A" />
+      </g>
+    </svg>
+
+    <div class="s01-head">
+      <div class="s01-kicker">生活知识科普 · 开场</div>
+      <h1 class="s01-h1">早上喝咖啡，<br /><span class="hl">上午确实很精神</span></h1>
+    </div>
+
+    <div class="s01-sub"><span>很多同学早上爱来一杯咖啡提神，喝完脑子清醒、听课有精神。</span></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s01-illus", { y: 24 }, { y: 0, duration: 0.9, ease: "power2.out" }, 0);
+    tl.fromTo(".s01-kicker", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 0);
+    tl.fromTo(".s01-h1", { y: 36 }, { y: 0, duration: 0.8, ease: "power3.out" }, 0.15);
+    tl.fromTo(".s01-sub", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.6, ease: "power2.out" }, 0.2);
+    tl.fromTo(".s01-steam path", { y: 0, opacity: 0.85 }, { y: -26, opacity: 0.15, duration: 1.3, stagger: 0.18, repeat: 2, yoyo: true, ease: "sine.inOut" }, 0.6);
+    tl.fromTo("#s01-armgroup", { rotation: 0 }, { rotation: -8, duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: 1, transformOrigin: "10% 95%" }, 2.4);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s01"] = tl;
+  </script>
+</template>

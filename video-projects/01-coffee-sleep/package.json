@@ -1,0 +1,12 @@
+{
+  "name": "01-coffee-sleep",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "..\\..\\hyperframes.cmd preview",
+    "check": "..\\..\\hyperframes.cmd check",
+    "snapshot": "..\\..\\hyperframes.cmd snapshot",
+    "render": "..\\..\\hyperframes.cmd render",
+    "share": "..\\..\\hyperframes.cmd share"
+  }
+}

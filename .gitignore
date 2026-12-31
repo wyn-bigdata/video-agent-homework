@@ -1,0 +1,22 @@
+# 密钥与本地环境
+.env
+.env.*
+!.env.example
+
+# 本地工具链与依赖（体积大、与机器绑定，不入库）
+hyperframes/
+node_modules/
+**/node_modules/
+*.log
+
+# HyperFrames 临时/缓存产物
+.hyperframes/
+**/.hyperframes/
+
+# 任务临时输出（deliverables/ 正式产物保留）
+out/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.tmp

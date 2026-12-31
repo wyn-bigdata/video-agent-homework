@@ -1,0 +1,105 @@
+<template>
+  <style>
+    @font-face { font-family: "MSYH"; src: local("Microsoft YaHei"), local("Microsoft YaHei Regular"), local("微软雅黑"); font-weight: 400; }
+    @font-face { font-family: "MSYH"; src: local("Microsoft YaHei Bold"), local("Microsoft YaHei"); font-weight: 700; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "MSYH"; background: #F2F7FC; }
+    .s05-illus { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+    .s05-head { position: absolute; left: 200px; top: 100px; }
+    .s05-kicker { font-size: 36px; font-weight: 400; color: #6E86A3; letter-spacing: 8px; margin-bottom: 14px; }
+    .s05-h1 { font-size: 82px; font-weight: 700; color: #243447; line-height: 1.15; letter-spacing: 2px; }
+    .s05-h2 { font-size: 60px; font-weight: 700; color: #B85C22; margin-top: 14px; letter-spacing: 2px; }
+    .s05-sub { position: absolute; left: 0; right: 0; bottom: 104px; display: flex; justify-content: center; }
+    .s05-sub span { background: rgba(36, 52, 71, 0.88); color: #F7FAFF; font-size: 38px; font-weight: 400; line-height: 1.4; padding: 18px 42px; border-radius: 18px; letter-spacing: 1px; max-width: 1580px; text-align: center; }
+  </style>
+
+  <div id="root" data-composition-id="s05" data-width="1920" data-height="1080">
+    <svg class="s05-illus" id="s05-illus" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="0" y="0" width="1920" height="1080" fill="#F2F7FC" />
+      <rect x="0" y="0" width="1920" height="14" fill="#D6E4F5" />
+
+      <!-- 咖啡杯 -->
+      <g id="s05-cup">
+        <ellipse cx="420" cy="672" rx="180" ry="30" fill="#DCE9F8" />
+        <path d="M300,470 L540,470 L520,650 Q420,690 320,650 Z" fill="#FFF6E6" stroke="#C9773A" stroke-width="10" stroke-linejoin="round" />
+        <path d="M540,510 q86,10 74,78 q-10,52 -80,48" fill="none" stroke="#C9773A" stroke-width="12" stroke-linecap="round" />
+        <ellipse cx="420" cy="474" rx="118" ry="20" fill="#8A5A32" />
+        <g fill="none" stroke="#D9C3A5" stroke-width="9" stroke-linecap="round">
+          <path class="s05-steam" d="M372,420 q-22,-38 0,-76" />
+          <path class="s05-steam" d="M420,404 q-22,-40 0,-80" />
+          <path class="s05-steam" d="M468,420 q-22,-38 0,-76" />
+        </g>
+      </g>
+
+      <!-- 指向大脑的箭头 -->
+      <g id="s05-arrow">
+        <line x1="640" y1="580" x2="970" y2="580" stroke="#9FB9D8" stroke-width="12" stroke-linecap="round" stroke-dasharray="26 22" />
+        <polygon points="1008,580 946,548 946,612" fill="#9FB9D8" />
+      </g>
+
+      <!-- 大脑与受体 -->
+      <g id="s05-brain">
+        <ellipse cx="1300" cy="600" rx="270" ry="200" fill="#BFD7F0" />
+        <ellipse cx="1300" cy="584" rx="266" ry="196" fill="#DCE9F8" />
+        <ellipse cx="1180" cy="440" rx="96" ry="62" fill="#DCE9F8" />
+        <ellipse cx="1300" cy="410" rx="106" ry="62" fill="#DCE9F8" />
+        <ellipse cx="1420" cy="444" rx="90" ry="58" fill="#DCE9F8" />
+        <g fill="none" stroke="#B9D2EE" stroke-width="8" stroke-linecap="round">
+          <path d="M1120,600 q40,-38 80,-6 q40,30 80,-4" />
+          <path d="M1260,700 q44,-36 88,-6 q42,30 84,-8" />
+        </g>
+        <!-- 受体凹槽 -->
+        <g fill="#F4F9FE" stroke="#7FA8DA" stroke-width="9">
+          <circle cx="1180" cy="470" r="34" />
+          <circle cx="1300" cy="470" r="34" />
+          <circle cx="1420" cy="470" r="34" />
+        </g>
+      </g>
+
+      <!-- 图例 -->
+      <g>
+        <circle cx="1560" cy="330" r="16" fill="#8A5A32" />
+        <text x="1590" y="342" font-family="MSYH" font-size="34" fill="#6B4423" font-weight="700">咖啡因</text>
+        <circle cx="1560" cy="392" r="16" fill="#3F7FD6" />
+        <text x="1590" y="404" font-family="MSYH" font-size="34" fill="#2F5F9E" font-weight="700">腺苷</text>
+      </g>
+
+      <!-- 从咖啡杯飘向大脑的咖啡因分子 -->
+      <g fill="#8A5A32">
+        <circle id="s05-d1" class="s05-dot" cx="480" cy="480" r="18" />
+        <circle id="s05-d2" class="s05-dot" cx="540" cy="520" r="16" />
+        <circle id="s05-d3" class="s05-dot" cx="500" cy="570" r="18" />
+        <circle id="s05-d4" class="s05-dot" cx="560" cy="600" r="15" />
+        <circle id="s05-d5" class="s05-dot" cx="520" cy="640" r="17" />
+      </g>
+    </svg>
+
+    <div class="s05-head">
+      <div class="s05-kicker">咖啡因怎么挡住困意</div>
+      <h1 class="s05-h1">咖啡因结构 ≈ 腺苷</h1>
+      <div class="s05-h2">能抢占腺苷的受体</div>
+    </div>
+
+    <div class="s05-sub"><span>咖啡里的咖啡因，分子结构和腺苷相似，能抢占腺苷的受体位置。</span></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s05-illus", { y: 16 }, { y: 0, duration: 0.7, ease: "power2.out" }, 0);
+    tl.fromTo(".s05-kicker", { y: 10 }, { y: 0, duration: 0.6, ease: "power2.out" }, 0);
+    tl.fromTo(".s05-h1", { y: 30 }, { y: 0, duration: 0.8, ease: "power3.out" }, 0.1);
+    tl.fromTo(".s05-h2", { y: 24 }, { y: 0, duration: 0.7, ease: "power3.out" }, 0.3);
+    tl.fromTo(".s05-sub", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 0.3);
+    tl.fromTo("#s05-cup", { y: 30 }, { y: 0, duration: 0.7, ease: "power2.out" }, 0.1);
+    tl.fromTo("#s05-arrow", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 0.7);
+    tl.fromTo("#s05-brain", { scale: 0.9, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.7, ease: "power2.out" }, 0.5);
+    tl.fromTo(".s05-dot", { opacity: 0 }, { opacity: 1, duration: 0.4, stagger: 0.2 }, 0.9);
+    tl.fromTo("#s05-d1", { x: 0, y: 0 }, { x: 700, y: -85, duration: 1.6, ease: "power2.inOut" }, 1.3);
+    tl.fromTo("#s05-d2", { x: 0, y: 0 }, { x: 760, y: -125, duration: 1.6, ease: "power2.inOut" }, 1.5);
+    tl.fromTo("#s05-d3", { x: 0, y: 0 }, { x: 920, y: -175, duration: 1.6, ease: "power2.inOut" }, 1.7);
+    tl.fromTo("#s05-d4", { x: 0, y: 0 }, { x: 680, y: -265, duration: 1.6, ease: "power2.inOut" }, 1.9);
+    tl.fromTo("#s05-d5", { x: 0, y: 0 }, { x: 840, y: -305, duration: 1.6, ease: "power2.inOut" }, 2.1);
+    tl.to("#s05-brain", { scale: 1.02, duration: 0.6, yoyo: true, repeat: 1, ease: "sine.inOut", transformOrigin: "50% 50%" }, 4.6);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s05"] = tl;
+  </script>
+</template>

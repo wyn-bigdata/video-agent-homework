@@ -1,0 +1,84 @@
+<template>
+  <style>
+    @font-face { font-family: "MSYH"; src: local("Microsoft YaHei"), local("Microsoft YaHei Regular"), local("微软雅黑"); font-weight: 400; }
+    @font-face { font-family: "MSYH"; src: local("Microsoft YaHei Bold"), local("Microsoft YaHei"); font-weight: 700; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "MSYH"; background: #FBF3E3; }
+    .s09-illus { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+    .s09-head { position: absolute; left: 0; right: 0; top: 62px; text-align: center; }
+    .s09-kicker { font-size: 38px; font-weight: 400; color: #8A5A2B; letter-spacing: 10px; margin-bottom: 8px; }
+    .s09-h1 { font-size: 72px; font-weight: 700; color: #3A2B22; line-height: 1.15; letter-spacing: 2px; }
+    .s09-board { position: absolute; left: 270px; top: 250px; width: 1380px; height: 536px; border-radius: 40px; }
+    .s09-board-bg { position: absolute; inset: 0; border-radius: 40px; background: #E9D3A9; opacity: 0.55; top: 14px; }
+    .s09-board-face { position: absolute; inset: 0; border-radius: 40px; background: #FFFDF7; border: 6px solid #EBD6AE; box-sizing: border-box; }
+    .s09-row { position: absolute; left: 84px; right: 84px; height: 110px; display: flex; align-items: center; gap: 38px; }
+    .s09-row svg { width: 104px; height: 104px; flex: 0 0 104px; }
+    .s09-row p { font-size: 66px; font-weight: 700; color: #3A2B22; letter-spacing: 2px; white-space: nowrap; }
+    .s09-row p .hl { color: #B85C22; }
+    .s09-sub { position: absolute; left: 0; right: 0; bottom: 104px; display: flex; justify-content: center; }
+    .s09-sub span { background: rgba(58, 43, 34, 0.88); color: #FFF8EC; font-size: 38px; font-weight: 400; line-height: 1.4; padding: 18px 42px; border-radius: 18px; letter-spacing: 1px; max-width: 1580px; text-align: center; }
+  </style>
+
+  <div id="root" data-composition-id="s09" data-width="1920" data-height="1080">
+    <svg class="s09-illus" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" data-layout-allow-overflow>
+      <rect x="0" y="0" width="1920" height="1080" fill="#FBF3E3" />
+      <circle cx="120" cy="960" r="170" fill="#F3E2C2" opacity="0.7" />
+      <circle cx="1800" cy="120" r="150" fill="#F3E2C2" opacity="0.7" />
+      <circle cx="1750" cy="980" r="90" fill="#F0DDB9" opacity="0.6" />
+    </svg>
+
+    <div class="s09-head">
+      <div class="s09-kicker">怎么喝不影响睡眠</div>
+      <h1 class="s09-h1">想提神又不影响睡眠，记住三点</h1>
+    </div>
+
+    <div class="s09-board" id="s09-board">
+      <div class="s09-board-bg"></div>
+      <div class="s09-board-face"></div>
+
+      <div class="s09-row" id="s09-row1" style="top: 40px">
+        <svg viewBox="0 0 104 104" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="52" cy="52" r="40" fill="#FFFFFF" stroke="#3F7FD6" stroke-width="7" />
+          <line x1="52" y1="52" x2="52" y2="26" stroke="#243447" stroke-width="7" stroke-linecap="round" />
+          <line x1="52" y1="52" x2="70" y2="60" stroke="#3F7FD6" stroke-width="7" stroke-linecap="round" />
+          <circle cx="52" cy="52" r="6" fill="#243447" />
+        </svg>
+        <p>① <span class="hl">尽量上午</span>喝</p>
+      </div>
+
+      <div class="s09-row" id="s09-row2" style="top: 212px">
+        <svg viewBox="0 0 104 104" xmlns="http://www.w3.org/2000/svg">
+          <path d="M76,46 q20,2 20,18 q0,16 -20,16" fill="none" stroke="#C9773A" stroke-width="8" stroke-linecap="round" />
+          <rect x="22" y="36" width="54" height="50" rx="10" fill="#FFF6E6" stroke="#C9773A" stroke-width="7" />
+          <ellipse cx="49" cy="38" rx="20" ry="6" fill="#7A4A2A" />
+          <line x1="16" y1="94" x2="82" y2="94" stroke="#C9773A" stroke-width="7" stroke-linecap="round" />
+          <path d="M40,26 q-6,-9 0,-18" fill="none" stroke="#C9A87C" stroke-width="6" stroke-linecap="round" />
+          <path d="M58,26 q-6,-9 0,-18" fill="none" stroke="#C9A87C" stroke-width="6" stroke-linecap="round" />
+        </svg>
+        <p>② 下午晚些时候<span class="hl">少喝</span></p>
+      </div>
+
+      <div class="s09-row" id="s09-row3" style="top: 384px">
+        <svg viewBox="0 0 104 104" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="52" cy="52" r="40" fill="#DDEEDF" stroke="#7FB894" stroke-width="7" />
+          <path d="M32,54 L46,68 L74,38" fill="none" stroke="#2F7A4F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <p>③ 敏感人群<span class="hl">减量、提前</span>喝</p>
+      </div>
+    </div>
+
+    <div class="s09-sub"><span>想提神又不影响睡眠，记住三点：咖啡尽量安排在上午；下午晚些时候少碰；敏感人群提前喝、控制量。</span></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(".s09-illus", { y: 16 }, { y: 0, duration: 0.8, ease: "power2.out" }, 0);
+    tl.fromTo(".s09-kicker", { y: 10 }, { y: 0, duration: 0.5, ease: "power2.out" }, 0);
+    tl.fromTo(".s09-h1", { y: 28 }, { y: 0, duration: 0.8, ease: "power3.out" }, 0.1);
+    tl.fromTo("#s09-board", { y: 54 }, { y: 0, duration: 0.7, ease: "power3.out" }, 0.05);
+    tl.fromTo(".s09-sub", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, 0.2);
+    tl.fromTo(".s09-row", { opacity: 0, y: 28, scale: 0.94, transformOrigin: "0% 50%" }, { opacity: 1, y: 0, scale: 1, duration: 0.55, ease: "back.out(1.6)", stagger: 2.0 }, 1.2);
+    tl.to(".s09-row", { scale: 1.012, duration: 0.5, yoyo: true, repeat: 1, ease: "sine.inOut", stagger: 0.4, transformOrigin: "0% 50%" }, 6.6);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s09"] = tl;
+  </script>
+</template>

@@ -1,0 +1,77 @@
+<template>
+  <style>
+    @font-face { font-family: "MSYH"; src: local("Microsoft YaHei"), local("Microsoft YaHei Regular"), local("微软雅黑"); font-weight: 400; }
+    @font-face { font-family: "MSYH"; src: local("Microsoft YaHei Bold"), local("Microsoft YaHei"); font-weight: 700; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "MSYH"; background: #F3F7FC; }
+    .s11-head { position: absolute; left: 0; right: 0; top: 96px; text-align: center; }
+    .s11-kicker { font-size: 36px; font-weight: 400; color: #6E86A3; letter-spacing: 8px; margin-bottom: 14px; }
+    .s11-h1 { font-size: 76px; font-weight: 700; color: #243447; letter-spacing: 2px; line-height: 1.15; }
+    .s11-row { position: absolute; left: 0; right: 0; top: 310px; display: flex; justify-content: center; align-items: center; }
+    .s11-card { width: 300px; height: 360px; margin: 0 40px; background: #FFFFFF; border: 5px solid #D7E3F1; border-radius: 32px; box-shadow: 0 14px 0 rgba(36, 52, 71, 0.08); display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding-top: 46px; box-sizing: border-box; }
+    .s11-ico { width: 120px; height: 120px; }
+    .s11-label { font-size: 46px; font-weight: 700; color: #243447; margin-top: 34px; letter-spacing: 2px; }
+    .s11-arrow { width: 0; height: 0; margin: 0; font-size: 64px; font-weight: 700; color: #6E86A3; line-height: 1; }
+    .s11-sub { position: absolute; left: 0; right: 0; bottom: 104px; display: flex; justify-content: center; }
+    .s11-sub span { background: rgba(36, 52, 71, 0.88); color: #F7FAFF; font-size: 38px; font-weight: 400; line-height: 1.4; padding: 18px 42px; border-radius: 18px; letter-spacing: 1px; max-width: 1580px; text-align: center; }
+  </style>
+
+  <div id="root" data-composition-id="s11" data-width="1920" data-height="1080">
+    <div class="s11-head">
+      <div class="s11-kicker">结尾总结</div>
+      <h1 class="s11-h1">一条链看懂咖啡与睡眠</h1>
+    </div>
+
+    <div class="s11-row">
+      <div class="s11-card">
+        <svg class="s11-ico" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="44" cy="46" r="20" fill="#3F7FD6" />
+          <circle cx="80" cy="56" r="16" fill="#3F7FD6" />
+          <circle cx="54" cy="84" r="17" fill="#3F7FD6" />
+          <text x="58" y="36" font-family="MSYH" font-size="34" font-weight="700" fill="#2F5F9E">Zz</text>
+        </svg>
+        <div class="s11-label">腺苷致困</div>
+      </div>
+      <div class="s11-arrow">→</div>
+      <div class="s11-card">
+        <svg class="s11-ico" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="60" cy="60" r="44" fill="none" stroke="#7FA8DA" stroke-width="9" stroke-dasharray="16 12" />
+          <circle cx="60" cy="60" r="26" fill="#8A5A32" />
+          <circle cx="53" cy="53" r="8" fill="#B08A5E" />
+        </svg>
+        <div class="s11-label">咖啡因挡困</div>
+      </div>
+      <div class="s11-arrow">→</div>
+      <div class="s11-card">
+        <svg class="s11-ico" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="60" cy="60" r="46" fill="#FFFFFF" stroke="#7FA8DA" stroke-width="9" />
+          <line x1="60" y1="60" x2="60" y2="28" stroke="#243447" stroke-width="8" stroke-linecap="round" />
+          <line x1="60" y1="60" x2="86" y2="70" stroke="#2F5F9E" stroke-width="8" stroke-linecap="round" />
+          <circle cx="60" cy="60" r="6" fill="#243447" />
+        </svg>
+        <div class="s11-label">代谢需时间</div>
+      </div>
+      <div class="s11-arrow">→</div>
+      <div class="s11-card">
+        <svg class="s11-ico" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="60" cy="60" r="46" fill="#4E9A6A" />
+          <path d="M34,62 L52,80 L88,42" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <div class="s11-label">按需饮用</div>
+      </div>
+    </div>
+
+    <div class="s11-sub"><span>总结：腺苷致困、咖啡因挡困、代谢需时间、按需饮用。</span></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(".s11-kicker", { y: 10 }, { y: 0, duration: 0.6, ease: "power2.out" }, 0);
+    tl.fromTo(".s11-h1", { y: 28 }, { y: 0, duration: 0.8, ease: "power3.out" }, 0.1);
+    tl.fromTo(".s11-sub", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 0.3);
+    tl.fromTo(".s11-card", { opacity: 0, y: 34, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.55, ease: "back.out(1.6)", stagger: 1.0 }, 0.6);
+    tl.fromTo(".s11-arrow", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out", stagger: 1.0 }, 1.1);
+    tl.to(".s11-card", { scale: 1.02, duration: 0.45, yoyo: true, repeat: 1, ease: "sine.inOut", stagger: 0.3, transformOrigin: "50% 50%" }, 5.6);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s11"] = tl;
+  </script>
+</template>
